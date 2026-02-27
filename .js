@@ -1,4 +1,5 @@
-<p>try dis link:</p><code>javascript:(function(){
+//below is a javascript: link Website Editor
+javascript: (function(){
 /* ========= NAME ========= */
 var EDITOR_NAME='edit.exe';
 
